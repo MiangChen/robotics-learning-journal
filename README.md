@@ -24,6 +24,8 @@
 
 　　[查看 ROS2 资料](https://xetk4h23q3.feishu.cn/wiki/PqSjwLhcKixoKakgLiycHJqhn3e?from=from_copylink)
 
+　　[查看 BotsTest 机器人机型、规格来源与学习资料](https://botstest.com/)
+
 <div style="page-break-after: always;"></div>
 
 ## 调研相关 
